@@ -1,0 +1,43 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+# Rider
+.idea/
+#/Packages are kept; but lock ensures reproducible versions
+Packages/manifest.json
+!Packages/packages-lock.json
+# Addressables build cache
+Assets/AddressableAssetsData/*/catalog_*.json
+Assets/StreamingAssets/aa/*
+# Crash/Profiler
+*.stacktrace
+# Gradle/Xcode junk
+*.gradle/
+*.ipa
+*.aab
+*.apk
+build/
+# Keystores local
+*.keystore
+*.jks
+.keystore/
+# Secrets
+*.p12
+*.mobileprovision
